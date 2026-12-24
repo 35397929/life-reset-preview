@@ -1,0 +1,25 @@
+{
+  "name": "2027 人生重启工作台 · Life Reset Sanctuary",
+  "short_name": "2027重启台",
+  "description": "双轨灵魂深度对话、12张命运塔罗主牌、2027全年作战地图与每日时间块云同步打卡工作台",
+  "start_url": "/life-reset-preview/",
+  "scope": "/life-reset-preview/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0A09",
+  "theme_color": "#0B0A09",
+  "icons": [
+    {
+      "src": "/life-reset-preview/pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/life-reset-preview/pwa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
